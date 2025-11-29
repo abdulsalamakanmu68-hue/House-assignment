@@ -46,7 +46,7 @@ function animate(){
         x = canvas2.width - radius; // Correct position
     } else if (x - radius <= 0){
         speed = -speed;
-        ctx2.fillStyle = "black";
+        ctx2.fillStyle = "blue";
         x = radius; // Correct position
     }
     requestAnimationFrame(animate);
