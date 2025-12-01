@@ -11,19 +11,26 @@ ctx.fillRect(100, 100, 300, 300); //  base of the house
 // Roof
 ctx.fillStyle = 'red'; 
 ctx.beginPath();
-ctx.moveTo(100, 100);
-ctx.lineTo(400, 100);
+ctx.moveTo(80, 100);
+ctx.lineTo(420, 100);
 ctx.lineTo(250, 0);
 ctx.fill();
 // window
 
 ctx.fillStyle = 'blue';
-ctx.fillRect(150, 150, 50, 50);
-ctx.fillRect(300, 150, 50, 50);
-ctx.fillRect(150, 225, 50, 50);
-ctx.fillRect(300, 225, 50, 50); 
-ctx.fillRect(150, 300, 50, 50);
-ctx.fillRect(300, 300, 50, 50);
+ctx.beginPath();
+ctx.arc(175, 150, 25, 0, 2 * Math.PI);
+ctx.fill();
+
+ctx.beginPath();
+ctx.arc(325, 150, 25, 0, 2 * Math.PI);
+ctx.fill();
+ctx.fillRect(150, 200, 50, 50);
+ctx.fillRect(300, 200, 50, 50); 
+ctx.fillRect(150, 270, 50, 50);
+ctx.fillRect(300, 270, 50, 50);
+ctx.fillRect(150, 340, 50, 50);
+ctx.fillRect(300, 340, 50, 50);
 
 ctx.fillStyle = 'black';
 ctx.fillRect(225, 300, 50, 100); // Door
